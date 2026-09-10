@@ -272,7 +272,7 @@
 python scripts/start_server.py
 ```
 
-浏览器自动打开 `http://localhost:8000/`（必须通过 HTTP 访问，`file://` 协议无法加载章节）。
+浏览器自动打开 `http://localhost:8002/`（必须通过 HTTP 访问，`file://` 协议无法加载章节）。
 
 ---
 

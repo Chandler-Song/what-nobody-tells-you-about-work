@@ -9,7 +9,7 @@ import webbrowser
 import threading
 import time
 
-PORT = 8000
+PORT = 8002
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
 
